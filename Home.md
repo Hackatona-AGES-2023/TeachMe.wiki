@@ -37,6 +37,11 @@ de forma interativa para proporcionar uma experiência de aprendizagem personali
 
 - **Acesso Universal**: A plataforma é acessível a partir de dispositivos móveis, tablets e computadores, permitindo que os usuários aprendam a qualquer hora e em qualquer lugar.
 
+
+[[https://github.com/Hackatona-AGES-2023/TeachMe/blob/master/fluxo.png|alt=fluxograma]]
+
+
+
 ## Tecnologias Utilizadas
 
 - **Inteligência Artificial**: Utilizamos a bibliotecas mais avançadas de IA, para criar um sistema inteligente capaz de entender, interagir e auxiliar os usuários de forma personalizada.
